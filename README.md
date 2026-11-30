@@ -1,5 +1,9 @@
 # UCI Adult Feature Engineering Assignment
 
+## 제출 보고서 재현
+
+최종 보고서에 사용한 코드, 실행 방법, 실험 결과 CSV는 [submission](./submission/)에 있습니다. 아래는 초기 scikit-learn 실험의 실행 방법입니다.
+
 ## Run
 
 ```bash
